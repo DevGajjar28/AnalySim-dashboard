@@ -16,6 +16,17 @@ This dashboard serves as the central nervous system for AnalySim researchers. It
 - **Global Health Metrics**: Overview of total active researchers, project domains, and dataset distributions.
 - **Audit Trails**: Monitoring recent activity feeds to ensure platform security and collaboration standards.
 
+### Screenshots:
+## End User:
+<img width="1916" height="854" alt="image" src="https://github.com/user-attachments/assets/2dce9bae-4b10-4a42-8419-5d239cfa8eaa" />
+<img width="1910" height="842" alt="image" src="https://github.com/user-attachments/assets/ba7e04a8-06b6-4090-86e3-3ffdb44d9f79" />
+<img width="931" height="493" alt="image" src="https://github.com/user-attachments/assets/68c22313-f24a-4655-ba84-0c75f1721702" />
+
+## Admin side:
+<img width="933" height="528" alt="image" src="https://github.com/user-attachments/assets/5b2c3297-87e7-4313-b9f2-724e3fac763d" />
+<img width="930" height="459" alt="image" src="https://github.com/user-attachments/assets/a4d7b296-2242-47e5-ae1c-8e2877e167e6" />
+
+
 ## 🛠 Technology Stack
 
 The project is built on a modern, high-performance web stack tailored for data-heavy scientific applications.
