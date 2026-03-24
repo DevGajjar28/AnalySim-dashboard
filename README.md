@@ -1,27 +1,44 @@
-# Dashboard
+# AnalySim Research Dashboard
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 14.2.13.
+A professional-grade, "Science-Premium" interactive dashboard designed for the **AnalySim** platform ([analysim.tech](https://analysim.tech/)). This dashboard provides researchers and administrators with high-density insights into simulations, data storage, and collaborative project management.
 
-## Development server
+## 🚀 Purpose & Use Cases
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+This dashboard serves as the central nervous system for AnalySim researchers. It bridges the gap between complex simulation data and actionable research management.
 
-## Code scaffolding
+### For Researchers
+- **Research Notes & Planning**: A persistent, inline module to track daily progress and future plans with built-in audit timestamps.
+- **Project Oversight**: Immediate access to recent notebooks, datasets, and collaborative forks.
+- **High-Density Metrics**: Real-time tracking of genomics sequences, climate models, and astrophysics simulations.
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+### For Administrators
+- **Storage Allocation Visualization**: A granular breakdown of storage consumption across the organization, helping identify resource-intensive projects and users.
+- **Global Health Metrics**: Overview of total active researchers, project domains, and dataset distributions.
+- **Audit Trails**: Monitoring recent activity feeds to ensure platform security and collaboration standards.
 
-## Build
+## 🛠 Technology Stack
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+The project is built on a modern, high-performance web stack tailored for data-heavy scientific applications.
 
-## Running unit tests
+- **Frontend Framework**: [Angular 14](https://angular.io/) (Strict Mode)
+- **UI Components**: [PrimeNG 14](https://www.primefaces.org/primeng/) & [Bootstrap 4.6](https://getbootstrap.com/)
+- **Data Visualization**: [Plotly.js](https://plotly.com/javascript/) & [D3.js](https://d3js.org/)
+- **Styling**: Vanilla SCSS (Custom "Science-Premium" Theme)
+- **Icons**: [FontAwesome 6](https://fontawesome.com/) & [PrimeIcons](https://www.primefaces.org/primeicons/)
+- **Utilities**: 
+  - `ngx-toastr` (Interactive Notifications)
+  - `@observablehq/runtime` (Reactive Notebook integration)
+  - `Angular Animations` (Micro-interactions)
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+## 📱 Responsiveness
 
-## Running end-to-end tests
+The dashboard features a **Mobile-First Responsive Header** with a collapsible navigation system, ensuring that researchers can monitor their simulations on any device—from high-resolution lab monitors to mobile phones.
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+## 🏁 Getting Started
 
-## Further help
+1. **Install Dependencies**: `npm install`
+2. **Launch Dev Server**: `npm start`
+3. **Build for Production**: `npm run build`
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+---
+*Developed for AnalySim - Empowering researchers with high-performance visualization.*
